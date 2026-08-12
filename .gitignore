@@ -1,0 +1,25 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Published release packages (upload these through GitHub Releases)
+publish/
+*.zip
+
+# Visual Studio / JetBrains user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Local application data and logs
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini

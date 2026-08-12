@@ -1,0 +1,42 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <sys:String x:Key="AppTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">ScreenSave</sys:String>
+    <sys:String x:Key="ScreenSaveAction" xmlns:sys="clr-namespace:System;assembly=mscorlib">Screen Save</sys:String>
+    <sys:String x:Key="RestoreRecentSession" xmlns:sys="clr-namespace:System;assembly=mscorlib">Restore Last Save</sys:String>
+    <sys:String x:Key="Session" xmlns:sys="clr-namespace:System;assembly=mscorlib">Session</sys:String>
+    <sys:String x:Key="Name" xmlns:sys="clr-namespace:System;assembly=mscorlib">Name</sys:String>
+    <sys:String x:Key="Extension" xmlns:sys="clr-namespace:System;assembly=mscorlib">Extension</sys:String>
+    <sys:String x:Key="FullPath" xmlns:sys="clr-namespace:System;assembly=mscorlib">Full path</sys:String>
+    <sys:String x:Key="Modified" xmlns:sys="clr-namespace:System;assembly=mscorlib">Modified</sys:String>
+    <sys:String x:Key="Registered" xmlns:sys="clr-namespace:System;assembly=mscorlib">Registered</sys:String>
+    <sys:String x:Key="Size" xmlns:sys="clr-namespace:System;assembly=mscorlib">Size</sys:String>
+    <sys:String x:Key="Exists" xmlns:sys="clr-namespace:System;assembly=mscorlib">Exists</sys:String>
+    <sys:String x:Key="FavoriteColumn" xmlns:sys="clr-namespace:System;assembly=mscorlib">Favorite</sys:String>
+    <sys:String x:Key="Created" xmlns:sys="clr-namespace:System;assembly=mscorlib">Created</sys:String>
+    <sys:String x:Key="FilesCount" xmlns:sys="clr-namespace:System;assembly=mscorlib">Files</sys:String>
+    <sys:String x:Key="Save" xmlns:sys="clr-namespace:System;assembly=mscorlib">Save</sys:String>
+    <sys:String x:Key="Order" xmlns:sys="clr-namespace:System;assembly=mscorlib">Order</sys:String>
+    <sys:String x:Key="ToggleFavorite" xmlns:sys="clr-namespace:System;assembly=mscorlib">Add / remove favorite</sys:String>
+    <sys:String x:Key="Select" xmlns:sys="clr-namespace:System;assembly=mscorlib">Select</sys:String>
+    <sys:String x:Key="AddSelectedFavorites" xmlns:sys="clr-namespace:System;assembly=mscorlib">Add selected to favorites</sys:String>
+    <sys:String x:Key="AddFiles" xmlns:sys="clr-namespace:System;assembly=mscorlib">Add files</sys:String>
+    <sys:String x:Key="Open" xmlns:sys="clr-namespace:System;assembly=mscorlib">Open</sys:String>
+    <sys:String x:Key="OpenLocation" xmlns:sys="clr-namespace:System;assembly=mscorlib">Open location</sys:String>
+    <sys:String x:Key="Favorite" xmlns:sys="clr-namespace:System;assembly=mscorlib">Favorite</sys:String>
+    <sys:String x:Key="RemoveIndex" xmlns:sys="clr-namespace:System;assembly=mscorlib">Remove from index</sys:String>
+    <sys:String x:Key="Home" xmlns:sys="clr-namespace:System;assembly=mscorlib">Home</sys:String>
+    <sys:String x:Key="Files" xmlns:sys="clr-namespace:System;assembly=mscorlib">Files</sys:String>
+    <sys:String x:Key="ByDate" xmlns:sys="clr-namespace:System;assembly=mscorlib">By modified date</sys:String>
+    <sys:String x:Key="Favorites" xmlns:sys="clr-namespace:System;assembly=mscorlib">Favorites</sys:String>
+    <sys:String x:Key="FavoriteFilesTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">Favorite files</sys:String>
+    <sys:String x:Key="AllFilesTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">All files</sys:String>
+    <sys:String x:Key="Sessions" xmlns:sys="clr-namespace:System;assembly=mscorlib">Sessions</sys:String>
+    <sys:String x:Key="Settings" xmlns:sys="clr-namespace:System;assembly=mscorlib">Settings</sys:String>
+    <sys:String x:Key="Language" xmlns:sys="clr-namespace:System;assembly=mscorlib">Language</sys:String>
+    <sys:String x:Key="SaveSettings" xmlns:sys="clr-namespace:System;assembly=mscorlib">Save settings</sys:String>
+    <sys:String x:Key="StartWithWindows" xmlns:sys="clr-namespace:System;assembly=mscorlib">Start with Windows sign-in</sys:String>
+    <sys:String x:Key="CloseToTray" xmlns:sys="clr-namespace:System;assembly=mscorlib">Minimize to the notification area when closing</sys:String>
+    <sys:String x:Key="PromptRestore" xmlns:sys="clr-namespace:System;assembly=mscorlib">Ask to restore the recent session at startup</sys:String>
+    <sys:String x:Key="MaskPaths" xmlns:sys="clr-namespace:System;assembly=mscorlib">Mask file paths in future logs</sys:String>
+    <sys:String x:Key="DatabaseLocation" xmlns:sys="clr-namespace:System;assembly=mscorlib">Database location</sys:String>
+</ResourceDictionary>

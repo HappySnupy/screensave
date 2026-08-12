@@ -1,0 +1,28 @@
+<Window x:Class="ScreenSave.Views.ScreenSaveSelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Screen Save" Height="500" Width="840" MinHeight="320" MinWidth="600" WindowStartupLocation="CenterOwner">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <TextBlock Text="Select the open documents to save in this Screen Save session." FontSize="16" Margin="0,0,0,10" />
+            <WrapPanel>
+                <Button Content="Select all" Command="{Binding SelectAllCommand}" Padding="10,4" Margin="0,0,8,0" />
+                <Button Content="Clear" Command="{Binding ClearSelectionCommand}" Padding="10,4" Margin="0,0,16,0" />
+                <ComboBox Width="110" ItemsSource="{Binding Extensions}" SelectedItem="{Binding SelectedExtension}" Margin="0,0,8,0" />
+                <Button Content="Select extension" Command="{Binding SelectExtensionCommand}" Padding="10,4" />
+            </WrapPanel>
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="Cancel" IsCancel="True" Padding="16,6" Margin="0,0,8,0" />
+            <Button Content="Save selected" IsDefault="True" Padding="16,6" Click="SaveSelected_Click" />
+        </StackPanel>
+        <DataGrid ItemsSource="{Binding Candidates}" AutoGenerateColumns="False" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridCheckBoxColumn Header="Save" Binding="{Binding IsSelected}" Width="60" />
+                <DataGridTextColumn Header="Name" Binding="{Binding File.FileName}" Width="180" IsReadOnly="True" />
+                <DataGridTextColumn Header="Extension" Binding="{Binding File.Extension}" Width="90" IsReadOnly="True" />
+                <DataGridTextColumn Header="Full path" Binding="{Binding File.FullPath}" Width="*" IsReadOnly="True" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Window>

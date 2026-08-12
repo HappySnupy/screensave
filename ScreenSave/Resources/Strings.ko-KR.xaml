@@ -1,0 +1,42 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <sys:String x:Key="AppTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">ScreenSave</sys:String>
+    <sys:String x:Key="ScreenSaveAction" xmlns:sys="clr-namespace:System;assembly=mscorlib">Screen Save</sys:String>
+    <sys:String x:Key="RestoreRecentSession" xmlns:sys="clr-namespace:System;assembly=mscorlib">Restore Last Save</sys:String>
+    <sys:String x:Key="Session" xmlns:sys="clr-namespace:System;assembly=mscorlib">세션</sys:String>
+    <sys:String x:Key="Name" xmlns:sys="clr-namespace:System;assembly=mscorlib">이름</sys:String>
+    <sys:String x:Key="Extension" xmlns:sys="clr-namespace:System;assembly=mscorlib">확장자</sys:String>
+    <sys:String x:Key="FullPath" xmlns:sys="clr-namespace:System;assembly=mscorlib">전체 경로</sys:String>
+    <sys:String x:Key="Modified" xmlns:sys="clr-namespace:System;assembly=mscorlib">수정일</sys:String>
+    <sys:String x:Key="Registered" xmlns:sys="clr-namespace:System;assembly=mscorlib">등록일</sys:String>
+    <sys:String x:Key="Size" xmlns:sys="clr-namespace:System;assembly=mscorlib">크기</sys:String>
+    <sys:String x:Key="Exists" xmlns:sys="clr-namespace:System;assembly=mscorlib">존재</sys:String>
+    <sys:String x:Key="FavoriteColumn" xmlns:sys="clr-namespace:System;assembly=mscorlib">즐겨찾기</sys:String>
+    <sys:String x:Key="Created" xmlns:sys="clr-namespace:System;assembly=mscorlib">생성일</sys:String>
+    <sys:String x:Key="FilesCount" xmlns:sys="clr-namespace:System;assembly=mscorlib">파일 수</sys:String>
+    <sys:String x:Key="Save" xmlns:sys="clr-namespace:System;assembly=mscorlib">저장</sys:String>
+    <sys:String x:Key="Order" xmlns:sys="clr-namespace:System;assembly=mscorlib">순서</sys:String>
+    <sys:String x:Key="ToggleFavorite" xmlns:sys="clr-namespace:System;assembly=mscorlib">즐겨찾기 등록 / 해제</sys:String>
+    <sys:String x:Key="Select" xmlns:sys="clr-namespace:System;assembly=mscorlib">선택</sys:String>
+    <sys:String x:Key="AddSelectedFavorites" xmlns:sys="clr-namespace:System;assembly=mscorlib">선택 항목 즐겨찾기 등록</sys:String>
+    <sys:String x:Key="AddFiles" xmlns:sys="clr-namespace:System;assembly=mscorlib">파일 추가</sys:String>
+    <sys:String x:Key="Open" xmlns:sys="clr-namespace:System;assembly=mscorlib">열기</sys:String>
+    <sys:String x:Key="OpenLocation" xmlns:sys="clr-namespace:System;assembly=mscorlib">파일 위치 열기</sys:String>
+    <sys:String x:Key="Favorite" xmlns:sys="clr-namespace:System;assembly=mscorlib">즐겨찾기</sys:String>
+    <sys:String x:Key="RemoveIndex" xmlns:sys="clr-namespace:System;assembly=mscorlib">인덱스 제거</sys:String>
+    <sys:String x:Key="Home" xmlns:sys="clr-namespace:System;assembly=mscorlib">홈</sys:String>
+    <sys:String x:Key="Files" xmlns:sys="clr-namespace:System;assembly=mscorlib">파일</sys:String>
+    <sys:String x:Key="ByDate" xmlns:sys="clr-namespace:System;assembly=mscorlib">날짜별</sys:String>
+    <sys:String x:Key="Favorites" xmlns:sys="clr-namespace:System;assembly=mscorlib">즐겨찾기</sys:String>
+    <sys:String x:Key="FavoriteFilesTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">즐겨찾기한 파일</sys:String>
+    <sys:String x:Key="AllFilesTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">모든 파일</sys:String>
+    <sys:String x:Key="Sessions" xmlns:sys="clr-namespace:System;assembly=mscorlib">세션</sys:String>
+    <sys:String x:Key="Settings" xmlns:sys="clr-namespace:System;assembly=mscorlib">설정</sys:String>
+    <sys:String x:Key="Language" xmlns:sys="clr-namespace:System;assembly=mscorlib">언어</sys:String>
+    <sys:String x:Key="SaveSettings" xmlns:sys="clr-namespace:System;assembly=mscorlib">설정 저장</sys:String>
+    <sys:String x:Key="StartWithWindows" xmlns:sys="clr-namespace:System;assembly=mscorlib">Windows 로그인 시 실행</sys:String>
+    <sys:String x:Key="CloseToTray" xmlns:sys="clr-namespace:System;assembly=mscorlib">닫을 때 알림 영역으로 최소화</sys:String>
+    <sys:String x:Key="PromptRestore" xmlns:sys="clr-namespace:System;assembly=mscorlib">시작 시 최근 세션 복원 여부 확인</sys:String>
+    <sys:String x:Key="MaskPaths" xmlns:sys="clr-namespace:System;assembly=mscorlib">향후 로그에서 파일 경로 숨기기</sys:String>
+    <sys:String x:Key="DatabaseLocation" xmlns:sys="clr-namespace:System;assembly=mscorlib">데이터베이스 위치</sys:String>
+</ResourceDictionary>
